@@ -1,0 +1,61 @@
+.cv-container {
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.profile-image {
+  color: #4a90e2;
+  font-size: 3rem;
+  margin-right: 20px;
+}
+
+.name {
+  font-size: 24px;
+}
+
+section {
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+h2 > .svg-inline--fa {
+  margin-right: 10px;
+}
+
+.fa-briefcase {
+  color: #f44336; /* Cambia il colore dell'icona faBriefcase */
+}
+
+.fa-user-tie {
+  color: #4caf50; /* Cambia il colore dell'icona faUserTie */
+}
+
+.fa-graduation-cap {
+  color: #ff9800; /* Cambia il colore dell'icona faGraduationCap */
+}
+
+h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin-bottom: 10px;
+}

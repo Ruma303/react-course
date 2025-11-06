@@ -1,0 +1,68 @@
+html,
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#main-page {
+    max-width: 100vw;
+    height: 100vh;
+    margin: 0 auto;
+    text-align: center;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#home-page {
+    height: 100vh;
+    background-image: url('./assets/Home/icons8-team-m0oSTE_MjsI-unsplash.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+.title-page {
+    font-size: 8em;
+    white-space: nowrap;
+}
+
+.paragraph-page {
+    font-style: italic;
+    font-size: 1.5em;
+}
+
+.carousel-item {
+    height: 100vh;
+    position: relative;
+}
+
+.carousel-img {
+    object-fit: contain;
+    max-height: 80vh;
+    max-width: 80vw;
+}
+
+.page-title {
+    color: white;
+    font-size: 8em;
+    white-space: nowrap;
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    z-index: 99;
+    transform: translate(-50%, -50%);
+}
+
+#man-title {
+    color: aquamarine;
+}
+
+#woman-title {
+    color: hotpink;
+}
+
+#tech-title {
+    color: #f60;
+}
